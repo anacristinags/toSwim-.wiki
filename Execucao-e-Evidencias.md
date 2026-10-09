@@ -68,18 +68,5 @@ O escopo de 64 testes da R2 coincide com a soma dos 5 arquivos alterados na roda
 | Retentativas | `retries: 0` fora de CI; cada teste tem uma única tentativa por execução. Nenhuma execução registrada menciona CI. |
 
 ## Evidências visuais
+[Playwright Test Report.pdf](https://github.com/user-attachments/files/33252820/Playwright.Test.Report.pdf)
 
-
-## Limitações conhecidas
-
-- O arquivo `e2e/test-results/.last-run.json` (commit `b9cf2e2`, 16/09/2026) registra `"status": "passed"` e `"failedTests": []`, mas não identifica a execução nem os testes.
-- A matriz registra 110 testes passando em 16/09/2026, mas **não há log dessa execução**.
-- Os resultados R2, R3 e R3-iso dependem do registro escrito: não há log, relatório ou trace que permita auditá-los.
-
-## Como gerar evidências rastreáveis
-
-1. Suba o ambiente local conforme o `e2e/README.md`: Postgres, Liquibase e API.
-2. Em `e2e/`, rode `npm test`. O relatório HTML fica em `e2e/playwright-report/`.
-3. Registre a data, o commit (`git rev-parse HEAD`) e o `git status`, que deve estar limpo.
-4. Guarde o relatório HTML, ou exporte JSON com `--reporter=json`, junto da documentação.
-5. Para ter screenshots das telas, ative `screenshot: 'on'` numa execução dedicada ou capture as telas manualmente. Depois, adicione as imagens em [Telas do Sistema](Telas-do-Sistema).
