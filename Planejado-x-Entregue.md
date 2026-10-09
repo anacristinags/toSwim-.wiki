@@ -1,14 +1,6 @@
 # Planejado × Entregue
 
-> **Rascunho local.** Ainda não foi publicado na Wiki. Voltar para a [Home](Home.md).
-
-## Fonte e método
-
-- **O que foi planejado:** o documento de requisitos criado inicailmente na fase de planejamento. O documento descreve, por tela, a funcionalidade, a história de usuário, os critérios de aceite, os cenários de teste, as regras de negócio e as possíveis melhorias.
-- **O que foi entregue:** o código no commit `664eb29` (rotas, views, controllers e DTOs) e os casos de `docs/matriz-testes.md`.
-- **Classificação:** é **desta revisão** e foi feita a partir do código e da matriz. Ela **precisa ser validada pela autora**. "Implementado" significa que o comportamento existe no código. Não significa que foi validado por teste. A validação por teste está na coluna de casos e em [Execução e Evidências](Execucao-e-Evidencias.md).
-- **Os cenários do documento não têm ID.** Eles são citados como "Tela — Cenário N", conforme a numeração do próprio documento. Nenhum ID novo foi criado.
-- **Associação entre cenários e casos da matriz:** foi feita nesta revisão. Um caso relacionado **não necessariamente valida o cenário por inteiro**: as diferenças estão na coluna de observações.
+**Link do Documento Incialmente Planejado:** [ToSwim](https://dtidigital-my.sharepoint.com/:b:/g/personal/rickson_lima_dtidigital_com_br/IQA35CQQeEcPS5V5aYlDx4QpAVRgXeRiVQBlmKL7pGGz3V8?e=v2T2Os)
 
 **Legenda:**
 
