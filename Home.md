@@ -25,7 +25,7 @@ O **toSwim** é uma aplicação para organizar, acompanhar e analisar treinos de
 
 Visão resumida. O comparativo de cada critério de aceite e cenário do documento está em [Planejado × Entregue](Planejado-x-Entregue.md). A relação com os casos está na [Matriz de Cobertura](Matriz-de-Cobertura.md).
 
-**Telas previstas no documento:**
+**Telas previstas no documento de planejamento:**
 
 | Tela | Situação |
 |---|---|
