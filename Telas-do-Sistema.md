@@ -20,12 +20,9 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
 | Configuração da Piscina | Não (piscina prevista como critério do Login) | `/piscina` | Configuracao da Piscina | Autenticada |
 
 
-### Layout geral (barra de topo e menu)
+### Banco de Dados
 
-- **Elementos:** barra de topo com o nome "toSwim App"; menu lateral para navegar entre as telas; opção "Sair" (logout).
-- **Rotas protegidas:** sem token, o acesso redireciona para `/login?redirect=<rota>`.
-- **Casos:** [NAV-001](Casos-de-Teste.md#nav-001), [NAV-002](Casos-de-Teste.md#nav-002), [NAV-003](Casos-de-Teste.md#nav-003), [NAV-004](Casos-de-Teste.md#nav-004), [NAV-005](Casos-de-Teste.md#nav-005).
-- **Screenshot:** _pendente_.
+<img width="1603" height="914" alt="Image" src="https://github.com/user-attachments/assets/31a52608-fe54-4c2f-a5b4-39e39af203f3" />
 
 <!-- ![Layout geral com menu lateral](images/telas/NOME-DO-ARQUIVO.png) -->
 
@@ -41,9 +38,7 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
 ### Cadastro (`/cadastro`)
 
 - **Elementos:** formulário de cadastro com confirmação de senha. O botão fica desabilitado enquanto o formulário é inválido.
-- **Integração com o backend:** a view chama `authService.cadastrar`. O `e2e/README.md` ainda diz que a tela não está integrada, ponto **a confirmar**.
-- **Casos:** [UI-CAD-001](Casos-de-Teste.md#ui-cad-001) a [UI-CAD-004](Casos-de-Teste.md#ui-cad-004). Eles cobrem apenas a validação do formulário.
-- **Screenshot:** _pendente_.
+<img width="987" height="919" alt="Image" src="https://github.com/user-attachments/assets/79520811-de58-4a11-b218-f7af51705ade" />
 
 <!-- ![Tela de cadastro](images/telas/NOME-DO-ARQUIVO.png) -->
 
@@ -57,7 +52,7 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
   - mensagem de limite ao atingir 5 fichas ativas.
 - **Diferenças em relação ao documento:** a ficha pode ser salva sem séries. As séries entram por diálogo, depois que a ficha já foi criada.
 - **Casos:** [UI-FICHA-001](Casos-de-Teste.md#ui-ficha-001) a [UI-FICHA-005](Casos-de-Teste.md#ui-ficha-005), [FICHA-017](Casos-de-Teste.md#ficha-017), [SERIE-010](Casos-de-Teste.md#serie-010).
-- **Screenshot:** _pendente_. Sugestões de captura: a lista de fichas, o diálogo de criação e o limite de 5 fichas.
+<img width="965" height="913" alt="Image" src="https://github.com/user-attachments/assets/8a808b04-d761-4761-8bd6-0625767d1b03" />
 
 <!-- ![Fichas de treino base](images/telas/NOME-DO-ARQUIVO.png) -->
 
@@ -69,7 +64,9 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
   - registro do tempo de cada tiro e finalização do treino.
 - **Diferenças em relação ao documento:** existe apenas o treino comum. Não há treino de meta de distância, edição de distância, adição de séries nem vínculo com a meta.
 - **Casos:** [TREINO-015](Casos-de-Teste.md#treino-015) e o teste sem ID `ui/treinos.spec.ts:18` ([lista](Casos-de-Teste.md#testes-automatizados-sem-id-na-matriz)).
-- **Screenshot:** _pendente_.
+<img width="586" height="915" alt="Image" src="https://github.com/user-attachments/assets/3096b8e2-d770-48fd-a863-b1b2200bbef5" />
+
+<img width="565" height="921" alt="Image" src="https://github.com/user-attachments/assets/40b47e1f-bf5a-495e-b578-c91adb56a087" />
 
 <!-- ![Execução do treino do dia](images/telas/NOME-DO-ARQUIVO.png) -->
 
@@ -82,7 +79,7 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
   - botão "Nova Meta", desabilitado quando não há séries.
 - **Diferenças em relação ao documento:** não há tipos de meta (distância ou velocidade). A criação usa um diálogo. Não há tela de detalhe.
 - **Casos:** [META-012](Casos-de-Teste.md#meta-012), [META-016](Casos-de-Teste.md#meta-016), [META-017](Casos-de-Teste.md#meta-017) e os testes sem ID `ui/metas.spec.ts:6` e `:15`.
-- **Screenshot:** _pendente_.
+<img width="1906" height="913" alt="Image" src="https://github.com/user-attachments/assets/317f2143-8271-4d57-9ac8-6f39b2cf6a40" />
 
 <!-- ![Metas de tempo](images/telas/NOME-DO-ARQUIVO.png) -->
 
@@ -94,7 +91,10 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
   - diálogo de detalhe com as séries e a marcação "Fora do pace médio".
 - **Diferenças em relação ao documento:** não há filtro por tipo de nado nem distância total acumulada.
 - **Casos:** [HIST-005](Casos-de-Teste.md#hist-005), [HIST-007](Casos-de-Teste.md#hist-007) e os testes sem ID `ui/historico.spec.ts:57` e `:67`.
-- **Screenshot:** _pendente_.
+
+<img width="826" height="919" alt="Image" src="https://github.com/user-attachments/assets/ce835418-f62e-4769-af27-6fac7be39ca9" />
+
+<img width="907" height="917" alt="Image" src="https://github.com/user-attachments/assets/bb678f6b-d7d2-4eff-bc27-819326b1c68a" />
 
 <!-- ![Histórico de treinos](images/telas/NOME-DO-ARQUIVO.png) -->
 
@@ -102,7 +102,7 @@ As telas planejadas vêm do documento de requisitos. Detalhes por critério est�
 
 - **Elementos:** seções "Tamanho da Piscina" e "Modo de Contagem Padrao". O cabeçalho reflete o tamanho salvo.
 - **Casos:** [PISC-008](Casos-de-Teste.md#pisc-008) e os testes sem ID `ui/piscina.spec.ts:5`, `:19` e `:51`.
-- **Screenshot:** _pendente_.
+<img width="988" height="913" alt="Image" src="https://github.com/user-attachments/assets/0a184293-94d9-4472-914c-10a38444267e" />
 
 <!-- ![Configuração da piscina](images/telas/NOME-DO-ARQUIVO.png) -->
 
